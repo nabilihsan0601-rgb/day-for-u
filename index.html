@@ -50,6 +50,10 @@ h2{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:500;marg
 #messagePanel.show{display:block;animation:rise .7s both}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 #messagePanel h3{font:500 1.8rem Georgia,serif;color:#b96f8b;text-align:center;margin:0 0 14px}
+.letter-message{font-family:Georgia,serif;font-size:1.02rem;line-height:1.95;color:#765766}
+.letter-message p{margin:0 0 17px}
+.letter-message .signature{text-align:center;color:#b96f8b;font-weight:bold;margin-top:26px;font-size:1.05rem}
+
 .edit-hint{background:#fff2f6;border:1px dashed #e7afc2;border-radius:12px;padding:14px;color:#946b7c;line-height:1.6}
 .editable{min-height:120px;outline:2px dashed transparent;border-radius:10px;padding:12px;line-height:1.9;white-space:pre-wrap}
 .editable:focus{outline-color:#edbfd0;background:#fff9fb}
@@ -81,7 +85,7 @@ footer{text-align:center;padding:24px;color:#b08c9b;font-size:.82rem}
 <header class="hero">
   <div class="wrap">
     <div class="eyebrow">a little birthday surprise</div>
-    <h1>Happy Birthday <span>Manja ♡</span></h1>
+    <h1>Happy Birthday <span>Bia ♡</span></h1>
     <p>Sebuah kejutan kecil yang dibuat khusus untuk hari istimewamu.</p>
     <button class="primary" id="startBtn">Buka kejutan kecil ini 💌</button>
     <p class="small-note">dibuat dengan penuh perhatian · untuk hari spesialmu</p>
@@ -98,7 +102,7 @@ footer{text-align:center;padding:24px;color:#b08c9b;font-size:.82rem}
     <div class="letter-area">
       <div class="envelope-stage" id="envelope" role="button" tabindex="0" aria-label="Buka amplop surat">
         <div class="envelope">
-          <div class="letter-card"><div class="seal">💌</div><strong>Untuk Manja</strong><span>sebuah pesan dariku</span></div>
+          <div class="letter-card"><div class="seal">💌</div><strong>Untuk Bia</strong><span>sebuah pesan dariku</span></div>
           <div class="flap"></div>
           <div class="envelope-heart">♡</div>
         </div>
@@ -107,8 +111,14 @@ footer{text-align:center;padding:24px;color:#b08c9b;font-size:.82rem}
     </div>
     <article id="messagePanel">
       <h3>Ruang pesan spesial</h3>
-      <div class="edit-hint">Bagian ini sengaja disediakan untuk kata-kata darimu. Kamu bisa mengisi teksnya nanti dengan mengganti tulisan di dalam elemen <b>editable</b> pada file <code>index.html</code>.</div>
-      <div class="editable" contenteditable="true" spellcheck="true" aria-label="Tempat menulis pesan pribadi">Tuliskan pesan ulang tahunmu di sini...</div>
+      <div class="letter-message">
+        <p>selamat ulang tahun ke-19, perempuan baik. 🤍</p>
+        <p>semoga semesta selalu punya cara untuk menjagamu, bahkan pada hari-hari ketika dunia terasa terlalu berat untuk dipeluk. ada banyak hal yang ingin mas sampaikan, tetapi barangkali tak semua rasa mampu diterjemahkan oleh kata-kata. mas hanya ingin dirimu tahu, di antara sekian banyak pertemuan yang pernah singgah dalam hidup, mengenalmu adalah salah satu hal yang paling ingin mas syukuri. 🥺</p>
+        <p>semoga segala yang pernah membuatmu patah perlahan menemukan jalan untuk sembuh, segala doa yang kau simpan diam-diam menemukan pintu untuk pulang, dan segala impian yang kau rawat tak berhenti tumbuh hanya karena sesekali dunia tak berpihak. 🌷</p>
+        <p>jika usia adalah perjalanan, mas berharap dirimu tak pernah kehilangan alasan untuk mencintai kehidupan. dan apabila kelak langkahmu terasa begitu jauh, semoga mas masih diberi kesempatan untuk menjadi tempatmu beristirahat, bukan sekadar seseorang yang menemanimu merayakan bahagia, tetapi juga seseorang yang bersedia tinggal ketika hari-hari tak lagi mudah. 🫶🏻</p>
+        <p>selamat ulang tahun, bia. terima kasih telah lahir, telah tumbuh, dan telah mempertemukan mas dengan bagian paling lembut dari kehidupan. semoga pada usia yang baru ini, bahagia lebih sering menemukanmu daripada luka. mas sayang bia, selalu. 🎂💗</p>
+        <p class="signature">Happy Birthday Desniyati Ilhap Rumbia ♡</p>
+      </div>
     </article>
   </section>
 
@@ -119,20 +129,20 @@ footer{text-align:center;padding:24px;color:#b08c9b;font-size:.82rem}
       <p>Beberapa foto dan momen yang ingin disimpan dalam halaman kecil ini.</p>
     </div>
     <div class="gallery-grid">
-      <figure class="photo-card"><img src="assets/masa-kecil.jpg" alt="Foto masa kecil Manja"><figcaption>Little you 🌼</figcaption></figure>
+      <figure class="photo-card"><img src="assets/masa-kecil.jpg" alt="Foto masa kecil Bia"><figcaption>Little you 🌼</figcaption></figure>
       <figure class="photo-card"><img src="assets/kenangan-01.jpg" alt="Foto kenangan bersama"><figcaption>A sweet memory</figcaption></figure>
       <figure class="photo-card"><img src="assets/photobooth.jpg" alt="Kolase foto photobooth"><figcaption>Photo booth moments</figcaption></figure>
       <figure class="photo-card wide"><img src="assets/selfie-berdua.jpg" alt="Foto selfie bersama"><figcaption>One of our favorite days</figcaption></figure>
       <figure class="photo-card"><img src="assets/cermin-cafe.jpg" alt="Foto di depan cermin"><figcaption>Together ♡</figcaption></figure>
       <figure class="photo-card"><img src="assets/busana-adat.jpg" alt="Foto mengenakan busana adat"><figcaption>A beautiful moment</figcaption></figure>
-      <figure class="photo-card wide"><img src="assets/portrait-manja.jpg" alt="Potret Manja"><figcaption>Just you, being lovely</figcaption></figure>
+      <figure class="photo-card wide"><img src="assets/portrait-manja.jpg" alt="Potret Bia"><figcaption>Just you, being lovely</figcaption></figure>
     </div>
   </section>
 </main>
 
 <section class="closing">
   <div class="flower">🌸 🌷 🌼</div>
-  <h2>Make a wish, Manja ♡</h2>
+  <h2>Make a wish, Bia ♡</h2>
   <p>Semoga halaman kecil ini bisa menjadi salah satu hal manis<br>yang menemani hari ulang tahunmu.</p>
   <div class="flower">✿ ♡ ✿</div>
 </section>
